@@ -4,7 +4,7 @@
 
 Software developer in Nagpur, India. I build backend services and REST APIs with **Python / FastAPI** and **Java / Spring Boot** on **PostgreSQL** and **MySQL**, and AI-assisted applications such as retrieval-augmented document question answering.
 
-🌐 **Website:** [ombawankule.vercel.app](https://ombawankule.vercel.app/) · 💼 [LinkedIn](https://www.linkedin.com/in/om-bawankule/) · 📷 [Instagram @theombawankule_](https://www.instagram.com/theombawankule_/) · ✉️ [bawankuleom7@gmail.com](mailto:bawankuleom7@gmail.com)
+🌐 **Website:** [ombawankule.vercel.app](https://ombawankule.vercel.app/) · 💼 [LinkedIn](https://www.linkedin.com/in/om-bawankule/) · 📷 [Instagram @theombawankule_](https://www.instagram.com/theombawankule_/) · 👥 [Facebook](https://www.facebook.com/OmBawankule08) · ✉️ [bawankuleom7@gmail.com](mailto:bawankuleom7@gmail.com)
 
 ## Selected projects
 
