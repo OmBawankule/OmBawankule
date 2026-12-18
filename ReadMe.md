@@ -10,12 +10,12 @@ Software developer in Nagpur, India. I build backend services and REST APIs with
 
 | Project | Stack | |
 |---|---|---|
-| **Production-Ready RAG Document QA System** | Python, FastAPI, LangChain, LangGraph, ChromaDB, pgVector, Ollama, Streamlit | [Project page](https://ombawankule.vercel.app/projects/rag-document-qa-system) |
-| **AI Air-Writing System**: write in the air, get text (MediaPipe + Tesseract OCR) | Python, OpenCV, MediaPipe | [Code](https://github.com/OmBawankule/AI-Air-Writing-System) · [Project page](https://ombawankule.vercel.app/projects/ai-air-writing-system) |
-| **Intelligent Inhaler**: smart inhalation-monitoring device (patent application filed) | Embedded systems, IoT | [Project page](https://ombawankule.vercel.app/projects/intelligent-inhaler) |
+| **Production-Ready RAG Document QA System** | Python, FastAPI, LangChain, LangGraph, ChromaDB, pgVector, Ollama, Streamlit | [Website](https://ombawankule.vercel.app/) |
+| **AI Air-Writing System**: write in the air, get text (MediaPipe + Tesseract OCR) | Python, OpenCV, MediaPipe | [Code](https://github.com/OmBawankule/AI-Air-Writing-System) |
+| **Intelligent Inhaler**: smart inhalation-monitoring device (patent application filed) | Embedded systems, IoT | [Website](https://ombawankule.vercel.app/) |
 | **News Article Classification (ML)**: AG News text classification pipeline | Python, scikit-learn, NLTK, pandas | [Code](https://github.com/OmBawankule/news-article-classification-ml) |
 
-More on the website: [all projects](https://ombawankule.vercel.app/projects) · [patents & research](https://ombawankule.vercel.app/research)
+More projects, patent applications and research on the website: [ombawankule.vercel.app](https://ombawankule.vercel.app/)
 
 ## Tech
 **Languages:** Python · Java · C · C++ · JavaScript · TypeScript · SQL
